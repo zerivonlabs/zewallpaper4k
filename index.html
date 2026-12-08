@@ -1,213 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZeWallpaper 4K — Privacy Policy</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            background-color: #0a0a0a;
-            color: #e0e0e0;
-            font-family: 'Space Grotesk', sans-serif;
-            line-height: 1.7;
-            padding: 24px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            color: #ff2d78;
-            font-size: 28px;
-            font-weight: 700;
-            font-style: italic;
-            text-transform: uppercase;
-            border-bottom: 4px solid #ff2d78;
-            padding-bottom: 12px;
-            margin-bottom: 8px;
-        }
-
-        .effective-date {
-            color: #888;
-            font-size: 13px;
-            margin-bottom: 32px;
-        }
-
-        h2 {
-            color: #00e5ff;
-            font-size: 18px;
-            font-weight: 700;
-            text-transform: uppercase;
-            margin-top: 36px;
-            margin-bottom: 12px;
-            border-left: 4px solid #00e5ff;
-            padding-left: 12px;
-        }
-
-        p, li {
-            font-size: 14px;
-            color: #ccc;
-            margin-bottom: 12px;
-        }
-
-        ul {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        ul li::before {
-            content: "▸ ";
-            color: #ffe600;
-            font-weight: bold;
-        }
-
-        a {
-            color: #ff2d78;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .highlight {
-            color: #ffe600;
-            font-weight: 700;
-        }
-
-        .credit-box {
-            background: rgba(255, 255, 255, 0.03);
-            border: 2px solid #ffe600;
-            padding: 20px;
-            margin: 24px 0;
-        }
-
-        .credit-box h3 {
-            color: #ffe600;
-            font-size: 16px;
-            font-weight: 700;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-        }
-
-        .footer {
-            margin-top: 48px;
-            padding-top: 24px;
-            border-top: 2px solid #333;
-            text-align: center;
-            color: #666;
-            font-size: 12px;
-        }
-
-        .footer span {
-            color: #ff2d78;
-            font-weight: 700;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1016">
+  <meta name="description" content="Privacy Policy for Zerivon Gyro, the Android live wallpaper app from Mochisang Studio.">
+  <link rel="canonical" href="https://zerivonlabs.github.io/zewallpaper4k/">
+  <title>Privacy Policy · Zerivon Gyro</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #0d1016;
+      color: #f3f6fb;
+      font: 100%/1.65 system-ui, sans-serif;
+      --ink: #f3f6fb;
+      --muted: #b6c0cf;
+      --accent: #a8eb39;
+      --border: #30384a;
+      --panel: #151a26;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(100% - 2rem, 48rem); margin-inline: auto; }
+    a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+    header { padding-block: clamp(1.25rem, 5vw, 3rem) 0; }
+    .banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+      padding: clamp(.9rem, 3vw, 1.5rem);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      background: radial-gradient(ellipse at top left, #253420 0%, var(--panel) 65%);
+    }
+    .brand { display: flex; align-items: center; gap: .85rem; }
+    .brand img { display: block; width: 3.35rem; height: 3.35rem; }
+    .app-name { display: block; font-size: clamp(1.18rem, 4vw, 1.55rem); line-height: 1.15; font-weight: 750; }
+    .studio, .updated { color: var(--muted); font-size: .9rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .55rem; }
+    nav a {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+      padding: .35rem .8rem;
+      border: 1px solid var(--border);
+      border-radius: .7rem;
+      text-decoration: none;
+      color: var(--ink);
+      background: #1c2433;
+      font-weight: 650;
+    }
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
+    main { padding-block: clamp(1.65rem, 5vw, 3rem); }
+    article { scroll-margin-top: 1rem; }
+    article + article { border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 2.3rem; }
+    h1, .translation-title { margin: 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.16; letter-spacing: -.04em; }
+    section { margin-top: 1.65rem; }
+    section :is(h2, h3) { margin: 0 0 .45rem; font-size: 1.17rem; line-height: 1.4; }
+    p, ul { margin: 0; }
+    p + p, p + ul, ul + p { margin-top: .7rem; }
+    ul { padding-inline-start: 1.25rem; }
+    li + li { margin-top: .55rem; }
+    li::marker { color: var(--accent); }
+    .updated { margin: .55rem 0 1rem; }
+    .contact { border: 1px solid var(--border); border-radius: .9rem; background: var(--panel); padding: 1.1rem; }
+    footer { border-top: 1px solid var(--border); padding-block: 1rem 1.5rem; color: var(--muted); }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; }
+  </style>
 </head>
 <body>
+  <header class="wrap">
+    <div class="banner">
+      <div class="brand">
+        <img src="data:image/png;base64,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" width="192" height="192" alt="">
+        <div>
+          <span class="app-name">Zerivon Gyro</span>
+          <span class="studio">Mochisang Studio</span>
+        </div>
+      </div>
+      <nav aria-label="Language / Ngôn ngữ">
+        <a href="#en" lang="en">English</a>
+        <a href="#vi" lang="vi">Tiếng Việt</a>
+      </nav>
+    </div>
+  </header>
 
-    <h1>【 プライバシー 】Privacy Policy</h1>
-    <p class="effective-date">Effective Date: March 17, 2026 &nbsp;|&nbsp; Last Updated: March 17, 2026</p>
+  <main class="wrap">
+    <article id="en" lang="en" aria-labelledby="title-en">
+      <h1 id="title-en">Privacy Policy</h1>
+      <p class="updated">Last updated <time datetime="2026-12-09">December 9, 2026</time></p>
+      <p>This policy explains how <strong>Mochisang Studio</strong> handles information when you use <strong>Zerivon Gyro</strong>, our Android live wallpaper app. The app can be used without creating an account.</p>
 
-    <p>
-        This Privacy Policy explains how <span class="highlight">ZeWallpaper 4K</span> 
-        (developed by <span class="highlight">ZerivonLabs</span>) collects, uses, and protects 
-        your information when you use our application. We are committed to protecting your 
-        privacy and ensuring a safe user experience.
-    </p>
+      <section>
+        <h2>Motion sensors and settings</h2>
+        <p>The app reads the device’s available motion sensors, such as the gyroscope or accelerometer, to animate the preview and live wallpaper as you tilt your phone. The wallpaper feature processes these readings on the device.</p>
+        <p>Your language, display preferences, favorite wallpapers, wallpaper selection and unlock progress are stored on your device.</p>
+      </section>
 
-    <h2>1. Information We Collect</h2>
-    <p>ZeWallpaper 4K collects minimal data necessary to provide and improve the service:</p>
-    <ul>
-        <li><strong>Analytics Data:</strong> Anonymous usage data such as screen views, feature interactions, 
-            and session duration — collected via <strong>Firebase Analytics</strong>.</li>
-        <li><strong>Crash Reports:</strong> Anonymized crash logs and device information — collected via 
-            <strong>Firebase Crashlytics</strong> to help us fix bugs quickly.</li>
-        <li><strong>Performance Data:</strong> App startup time, network request latency, and rendering 
-            performance — collected via <strong>Firebase Performance Monitoring</strong>.</li>
-        <li><strong>Push Notification Token:</strong> A device token used to send push notifications 
-            via <strong>Firebase Cloud Messaging (FCM)</strong>. You can opt out at any time in Settings.</li>
-        <li><strong>Local Preferences:</strong> Your in-app settings (username, language, display mode, 
-            notification preference) are stored <strong>locally on your device only</strong> using 
-            Android DataStore. This data never leaves your device.</li>
-    </ul>
-
-    <h2>2. Information We Do NOT Collect</h2>
-    <ul>
-        <li>We do <strong>not</strong> collect your name, email address, phone number, or any personally identifiable information (PII).</li>
-        <li>We do <strong>not</strong> track your location.</li>
-        <li>We do <strong>not</strong> access your contacts, camera, or microphone.</li>
-        <li>We do <strong>not</strong> sell or share your data with third parties for advertising purposes.</li>
-    </ul>
-
-    <h2>3. Third-Party Services</h2>
-    <p>ZeWallpaper 4K uses the following third-party services that may collect data according to their own privacy policies:</p>
-    <ul>
-        <li><strong>Firebase (Google):</strong> Analytics, Crashlytics, Performance Monitoring, Cloud Messaging, 
-            Remote Config, and In-App Messaging. 
-            <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy →</a></li>
-        <li><strong>Supabase:</strong> Backend-as-a-Service used for serving wallpaper metadata and image URLs. 
-            <a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy →</a></li>
-    </ul>
-
-    <h2>4. Wallpaper Image Sources & Credits</h2>
-    <div class="credit-box">
-        <h3>📸 Image Source Credits</h3>
-        <p>The wallpapers available in ZeWallpaper 4K are sourced from the following platforms:</p>
+      <section>
+        <h2>Advertising and rewards</h2>
+        <p>We use <strong>Google AdMob</strong> to serve ads, with <strong>Unity Ads</strong> and <strong>Liftoff Monetize (Vungle)</strong> as mediation partners. When you choose to watch a rewarded ad, the app uses the ad completion result to record your wallpaper unlock progress.</p>
+        <p>Depending on the ad provider, device settings and your privacy choices, these SDKs may collect or receive IP addresses, advertising and other device identifiers, device and operating system information, diagnostics, and interactions such as ad views, clicks and video completions. An IP address may be used to estimate your general location. The providers use this data to deliver ads, personalize them where permitted, measure results, and detect fraud or invalid traffic. They may share it with advertising and measurement partners for those purposes.</p>
         <ul>
-            <li><strong>Reddit</strong> — Community-shared wallpapers from public subreddits. 
-                <a href="https://www.reddit.com" target="_blank">reddit.com →</a></li>
-            <li><strong>Lexica.art</strong> — AI-generated artwork and wallpapers. 
-                <a href="https://lexica.art" target="_blank">lexica.art →</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from apps that use its services</a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Ads privacy policy</a></li>
+          <li><a href="https://www.liftoff.ai/privacy-policy/">Liftoff Monetize privacy policy</a></li>
         </ul>
-        <p>All images are used in compliance with the respective platform's terms of service. 
-           If you are a content creator and believe your work has been included without proper authorization, 
-           please contact us at the email below and we will promptly remove it.</p>
+      </section>
+
+      <section>
+        <h2>Analytics, diagnostics and app configuration</h2>
+        <ul>
+          <li><strong>Firebase Analytics</strong> helps us understand app usage through events such as launches and sessions, app and device information, and app instance identifiers.</li>
+          <li><strong>Firebase Crashlytics</strong> collects crash information, including stack traces, installation identifiers and device or app details, to help us diagnose failures.</li>
+          <li><strong>Firebase Performance Monitoring</strong> collects timing and diagnostic information, such as app startup and network request performance, to help us diagnose slowdowns.</li>
+          <li><strong>Firebase Remote Config</strong> uses an app installation identifier and app information to return configuration values, including whether ads are enabled and the minimum supported app version.</li>
+        </ul>
+        <p>Google processes this data to provide these services. <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a></p>
+      </section>
+
+      <section>
+        <h2>Retention and security</h2>
+        <p>Local preferences and unlock progress are kept until you clear the app’s storage or uninstall it. Data sent to Google, Unity or Liftoff is subject to the retention practices described in the notices above. If you email us, we use your email address and what you send to handle your request. We keep support correspondence as long as needed to handle the request and meet applicable obligations.</p>
+        <p>The app uses encrypted connections to communicate with its online services. Service providers may process data in countries other than the country where you live.</p>
+      </section>
+
+      <section>
+        <h2>Your privacy choices</h2>
+        <ul>
+          <li>Where available, use <strong>Settings → Ad privacy options</strong> to review or change your choices about ads. Google’s User Messaging Platform manages this dialog when it is required.</li>
+          <li>You can manage your advertising ID in Android’s privacy settings. Clearing the app’s storage removes local favorites, settings and unlock progress. It does not remove data already sent to service providers.</li>
+          <li>Contact us to request access, correction or deletion of personal data, or to exercise other privacy rights that apply to you. You can use the providers’ notices above to exercise rights over data they process independently.</li>
+        </ul>
+        <p>If you are a parent or guardian and believe a child has provided personal data through the app, please contact us so we can review the situation.</p>
+      </section>
+
+      <section class="contact">
+        <h2>Privacy contact</h2>
+        <p>For privacy questions or requests, email Mochisang Studio at <a href="mailto:zerivonlabs@gmail.com">zerivonlabs@gmail.com</a>.</p>
+        <p>We publish policy changes here with an updated date. This page is hosted on GitHub Pages, which logs visitor IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
+      </section>
+    </article>
+
+    <article id="vi" lang="vi" aria-labelledby="title-vi">
+      <h2 id="title-vi" class="translation-title">Chính sách quyền riêng tư</h2>
+      <p class="updated">Cập nhật ngày <time datetime="2026-12-09">9 tháng 12 năm 2026</time></p>
+      <p>Chính sách này giải thích cách <strong>Mochisang Studio</strong> xử lý thông tin khi bạn dùng <strong>Zerivon Gyro</strong>, ứng dụng hình nền động cho Android. Bạn có thể dùng ứng dụng mà không cần tạo tài khoản.</p>
+
+      <section>
+        <h3>Cảm biến chuyển động và cài đặt</h3>
+        <p>Ứng dụng đọc các cảm biến chuyển động có sẵn trên thiết bị, như con quay hồi chuyển hoặc gia tốc kế, để tạo hiệu ứng khi bạn nghiêng máy lúc xem trước hoặc dùng hình nền động. Tính năng hình nền xử lý dữ liệu cảm biến ngay trên thiết bị.</p>
+        <p>Ngôn ngữ, tùy chọn hiển thị, hình nền yêu thích, hình nền đã chọn và tiến độ mở khóa được lưu trên thiết bị của bạn.</p>
+      </section>
+
+      <section>
+        <h3>Quảng cáo và phần thưởng</h3>
+        <p>Ứng dụng phân phát quảng cáo qua <strong>Google AdMob</strong>, với <strong>Unity Ads</strong> và <strong>Liftoff Monetize (Vungle)</strong> là các đối tác dàn xếp quảng cáo. Khi bạn chọn xem quảng cáo nhận thưởng, ứng dụng dùng kết quả hoàn thành quảng cáo để ghi nhận tiến độ mở khóa hình nền.</p>
+        <p>Tùy theo nhà cung cấp quảng cáo, cài đặt thiết bị và lựa chọn quyền riêng tư của bạn, các SDK này có thể thu thập hoặc nhận địa chỉ IP, mã nhận dạng quảng cáo và mã nhận dạng thiết bị khác, thông tin thiết bị và hệ điều hành, dữ liệu chẩn đoán, cùng các tương tác như lượt xem, lượt nhấp và lượt xem hết video. Địa chỉ IP có thể được dùng để ước tính khu vực của bạn. Nhà cung cấp xử lý dữ liệu để phân phát và đo lường quảng cáo, cá nhân hóa khi được phép, đồng thời phát hiện gian lận hoặc lưu lượng không hợp lệ. Họ có thể chia sẻ dữ liệu với các đối tác quảng cáo và đo lường cho các mục đích này.</p>
+        <ul>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ ứng dụng dùng dịch vụ của Google</a></li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Chính sách quyền riêng tư của Unity Ads</a></li>
+          <li><a href="https://www.liftoff.ai/privacy-policy/">Chính sách quyền riêng tư của Liftoff Monetize</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Phân tích, chẩn đoán và cấu hình ứng dụng</h3>
+        <ul>
+          <li><strong>Firebase Analytics</strong> giúp chúng tôi hiểu cách ứng dụng được sử dụng thông qua các sự kiện như lượt mở và phiên sử dụng, thông tin ứng dụng và thiết bị, cùng mã nhận dạng phiên bản cài đặt ứng dụng.</li>
+          <li><strong>Firebase Crashlytics</strong> thu thập thông tin khi ứng dụng bị lỗi, gồm dấu vết lỗi, mã nhận dạng bản cài và thông tin thiết bị hoặc ứng dụng, để giúp chúng tôi tìm nguyên nhân.</li>
+          <li><strong>Firebase Performance Monitoring</strong> thu thập số liệu thời gian và dữ liệu chẩn đoán, như thời gian khởi động và hiệu năng của yêu cầu mạng, để giúp chúng tôi tìm nguyên nhân gây chậm.</li>
+          <li><strong>Firebase Remote Config</strong> dùng mã nhận dạng bản cài và thông tin ứng dụng để trả về cấu hình, gồm trạng thái bật quảng cáo và phiên bản ứng dụng tối thiểu được hỗ trợ.</li>
+        </ul>
+        <p>Google xử lý dữ liệu này để cung cấp các dịch vụ trên. <a href="https://firebase.google.com/support/privacy">Thông tin về quyền riêng tư và bảo mật của Firebase</a></p>
+      </section>
+
+      <section>
+        <h3>Lưu trữ và bảo mật</h3>
+        <p>Cài đặt và tiến độ mở khóa được lưu trên thiết bị cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ cài đặt. Dữ liệu gửi tới Google, Unity hoặc Liftoff được lưu theo chính sách của từng bên được liên kết ở trên. Nếu bạn gửi email, chúng tôi dùng địa chỉ email và nội dung bạn cung cấp để xử lý yêu cầu. Chúng tôi giữ thư hỗ trợ trong thời gian cần thiết để xử lý yêu cầu và đáp ứng các nghĩa vụ áp dụng.</p>
+        <p>Ứng dụng dùng kết nối mã hóa để giao tiếp với các dịch vụ trực tuyến. Nhà cung cấp dịch vụ có thể xử lý dữ liệu tại các quốc gia khác với nơi bạn sinh sống.</p>
+      </section>
+
+      <section>
+        <h3>Lựa chọn về quyền riêng tư</h3>
+        <ul>
+          <li>Khi mục này xuất hiện, vào <strong>Cài đặt → Tùy chọn quyền riêng tư quảng cáo</strong> để xem hoặc thay đổi lựa chọn về quảng cáo. Nền tảng User Messaging Platform của Google quản lý hộp thoại này khi cần.</li>
+          <li>Bạn có thể quản lý mã nhận dạng quảng cáo trong phần quyền riêng tư của Android. Xóa dữ liệu ứng dụng sẽ xóa mục yêu thích, cài đặt và tiến độ mở khóa lưu trên thiết bị. Dữ liệu đã gửi tới nhà cung cấp vẫn được xử lý theo chính sách của họ.</li>
+          <li>Bạn có thể liên hệ với chúng tôi để yêu cầu truy cập, sửa hoặc xóa dữ liệu cá nhân, hoặc thực hiện các quyền riêng tư khác áp dụng với bạn. Với dữ liệu do nhà cung cấp tự xử lý, bạn có thể làm theo hướng dẫn trong chính sách của từng bên.</li>
+        </ul>
+        <p>Nếu bạn là cha mẹ hoặc người giám hộ và cho rằng trẻ đã cung cấp dữ liệu cá nhân thông qua ứng dụng, vui lòng liên hệ để chúng tôi xem xét.</p>
+      </section>
+
+      <section class="contact">
+        <h3>Liên hệ về quyền riêng tư</h3>
+        <p>Để gửi câu hỏi hoặc yêu cầu về quyền riêng tư, liên hệ Mochisang Studio qua <a href="mailto:zerivonlabs@gmail.com">zerivonlabs@gmail.com</a>.</p>
+        <p>Chúng tôi công bố các thay đổi chính sách và ghi ngày cập nhật tại đây. Trang này được lưu trữ trên GitHub Pages, dịch vụ ghi lại địa chỉ IP của khách truy cập để bảo đảm an ninh. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Tuyên bố quyền riêng tư của GitHub</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>© 2026 Mochisang Studio</small>
+      <a href="https://play.google.com/store/apps/details?id=com.zerivonlabs.chaosmode">Google Play</a>
     </div>
-
-    <h2>5. Data Security</h2>
-    <p>We take the security of your data seriously. We implement industry-standard security measures 
-       to protect the application and your information, including:</p>
-    <ul>
-        <li>Encrypted communication between the app and our servers.</li>
-        <li>Secure storage of sensitive configuration data.</li>
-        <li>Code protection and integrity verification in release builds.</li>
-        <li>Regular security reviews and updates.</li>
-    </ul>
-
-    <h2>6. Children's Privacy</h2>
-    <p>ZeWallpaper 4K is not directed at children under the age of 13. We do not knowingly 
-       collect personal information from children. If you believe we have inadvertently collected 
-       such information, please contact us and we will delete it immediately.</p>
-
-    <h2>7. Your Rights</h2>
-    <ul>
-        <li>You can <strong>disable push notifications</strong> at any time via the app's Settings screen or your device's system settings.</li>
-        <li>You can <strong>clear all cached data</strong> from within the app's Settings screen.</li>
-        <li>You can <strong>uninstall the app</strong> at any time, which will remove all locally stored preferences and cache.</li>
-        <li>You may request <strong>data deletion</strong> by contacting us at the email below.</li>
-    </ul>
-
-    <h2>8. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Changes will be reflected on this page 
-       with an updated "Last Updated" date. Continued use of the app after changes constitutes 
-       acceptance of the new policy.</p>
-
-    <h2>9. Contact Us</h2>
-    <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:</p>
-    <ul>
-        <li><strong>Email:</strong> <a href="mailto:zerivonlabs@gmail.com">zerivonlabs@gmail.com</a></li>
-        <li><strong>Developer:</strong> ZerivonLabs</li>
-    </ul>
-
-    <div class="footer">
-        <p>© 2026 <span>ZerivonLabs</span>. All rights reserved.</p>
-        <p>ZeWallpaper 4K — Built with 🔥 from Vietnam</p>
-    </div>
-
+  </footer>
 </body>
 </html>
